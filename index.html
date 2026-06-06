@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celestial Roleplay | Serveur GTA V</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Oswald:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <img src="pic.png" alt="Loading Logo" class="pulse-logo">
+    </div>
+
+    <header>
+        <div class="logo-container">
+            <img src="pic.png" alt="Celestial RP Logo" id="main-logo">
+            <span class="logo-text">CELESTIAL</span>
+        </div>
+        
+        <div class="player-counter">
+            <span class="status-dot"></span>
+            <span id="live-players">--</span> joueurs en ligne
+        </div>
+
+        <div class="burger-menu" id="burger-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <nav id="nav-overlay">
+        <ul>
+            <li><a href="#" data-target="accueil" class="nav-link">Accueil</a></li>
+            <li><a href="#" data-target="reglement" class="nav-link">Règlement</a></li>
+            <li><a href="#" data-target="boutique" class="nav-link">Boutique</a></li>
+            <li><a href="#" data-target="recrutements" class="nav-link">Recrutements</a></li>
+            <li><a href="#" data-target="staff" class="nav-link">Équipe Staff</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="accueil" class="page-section active glass-panel">
+            <h1 class="glitch">BIENVENUE SUR CELESTIAL</h1>
+            <p>Plongez dans l'expérience Roleplay ultime. Incarnez votre personnage, rejoignez une faction, gérez votre entreprise ou régnez sur le monde criminel. Votre histoire commence ici.</p>
+            <div class="cta-container">
+                <a href="https://discord.gg/vwSZKxMJYe" class="btn btn-primary" target="_blank">Nous rejoindre sur Discord</a>
+                <a href="#" class="btn btn-secondary">Se connecter au serveur</a>
+            </div>
+
+            <div class="faq-container">
+                <h2 class="faq-title">Guide & FAQ</h2>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Comment rejoindre le serveur en jeu ? <span>+</span></div>
+                    <div class="faq-answer">
+                        <p>1. Rejoignez notre serveur Discord officiel en cliquant sur le bouton ci-dessus.<br>
+                        2. Lancez l'application FiveM sur votre ordinateur et connectez-y votre compte Discord.<br>
+                        3. Recherchez le nom <strong>Celestial Roleplay</strong> dans la liste des serveurs, ou utilisez le bouton de connexion rapide sur le site.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Le serveur nécessite-t-il une Whitelist ? <span>+</span></div>
+                    <div class="faq-answer">
+                        <p>Notre serveur dispose d'une sécurité automatique par Discord. Il vous suffit d'avoir rejoint notre serveur Discord officiel pour valider la douane et être autorisé à vous connecter instantanément en jeu.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Où trouver les circuits d'activités illégales ? <span>+</span></div>
+                    <div class="faq-answer">
+                        <p>Conformément à l'article 4.36 du règlement, les circuits sont jalousement gardés par les groupes criminels officiels. Tout se découvre de manière purement immersive en effectuant des rencontres et des enquêtes directement en jeu (RP).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reglement" class="page-section glass-panel">
+            <h2>RÈGLEMENT DU SERVEUR</h2>
+            <p class="subtitle text-center">L’administration considère que le règlement est lu dès votre arrivée.</p>
+            
+            <div class="tabs-container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="general">Général & Boutique</button>
+                    <button class="tab-btn" data-tab="legal">Légal (EMS, LSPD, Entreprise)</button>
+                    <button class="tab-btn" data-tab="illegal">Illégal</button>
+                </div>
+
+                <div class="tab-content scrollable">
+                    <div id="general" class="tab-pane active">
+                        <h3>RÈGLEMENT GÉNÉRAL</h3>
+                        <ul>
+                            <li><strong>0.01</strong> • Le Freekill est interdit. Tuer sans raison.</li>
+                            <li><strong>0.02</strong> • Le Carkill est interdit. Écraser sans raison.</li>
+                            <li><strong>0.03</strong> • Le NoFear est interdit. Ne pas avoir peur quand il le faut.</li>
+                            <li><strong>0.04</strong> • Le NoPain est interdit. Ne pas avoir mal après une blessure.</li>
+                            <li><strong>0.05</strong> • Le Métagaming est interdit. Utiliser des infos HRP en RP.</li>
+                            <li><strong>0.06</strong> • Le NLR est interdit. Revenir sur une scène après sa mort.</li>
+                            <li><strong>0.07</strong> • Le ForceRP est interdit. Forcer une scène sans laisser le choix.</li>
+                            <li><strong>0.08</strong> • Le Hrp Vocal is interdit (y compris termes "papillon", "dieu", etc.).</li>
+                            <li><strong>0.09</strong> • Le NoRP est interdit. Refuser de jouer une scène.</li>
+                            <li><strong>0.10</strong> • Le PowerGaming est interdit. Actions irréalisables IRL.</li>
+                            <li><strong>0.11</strong> • La Conduite NoRP est interdite (accidents, trop vite, sauts...).</li>
+                            <li><strong>0.12</strong> • Le Road Rage est interdit.</li>
+                            <li><strong>0.13</strong> • Le RP de masse est à prendre en compte (Lieux publics pleins virtuellement).</li>
+                            <li><strong>0.14</strong> • Insultes autorisées dans un cadre RP (raison requise). Racisme/HRP sanctionnés.</li>
+                            <li><strong>0.15</strong> • Visage visible obligatoire en lieu public (hors passage pendant scène illégale).</li>
+                            <li><strong>0.16</strong> • Soumission aux autorités obligatoire (EMS, police) si détenu/blessé.</li>
+                            <li><strong>0.17</strong> • Interdit d'envoyer des infos radio quand soumis aux autorités.</li>
+                            <li><strong>0.18</strong> • Interdit d'être dans l'illégal si service public (sauf EMS).</li>
+                            <li><strong>0.19</strong> • Interdit de se déconnecter mort/en scène (crash provoqué inclus).</li>
+                            <li><strong>0.20</strong> • Arme en dernier recours.</li>
+                            <li><strong>0.21</strong> • Arnaque vente véhicule interdite (sauf customisation).</li>
+                            <li><strong>0.22</strong> • Ped animal : Interdit de parler/grogner.</li>
+                            <li><strong>0.23</strong> • Allusion au règlement interdite en scène RP.</li>
+                            <li><strong>0.24</strong> • Cheat/Duplication = Ban def.</li>
+                            <li><strong>0.25</strong> • Mods graphiques avantageux interdits (Tracers, Clearnight...). Optimisations autorisées.</li>
+                            <li><strong>0.26</strong> • Tenues troll interdites. Tenue cohérente obligatoire.</li>
+                            <li><strong>0.27</strong> • Vol de coffre : 50% max, seulement si ouvert ou braquage. Interdit en MASSRP.</li>
+                            <li><strong>0.28</strong> • Interdit de stocker la majorité de son argent en appartement/coffre de véhicule.</li>
+                        </ul>
+                        <h3>RÈGLEMENT BOUTIQUE</h3>
+                        <ul>
+                            <li><strong>5.01</strong> • Interdit de vendre/échanger véhicules boutique. 1 échange autorisé le 1er du mois.</li>
+                            <li><strong>5.02</strong> • Wipe : Vous gardez uniquement vos véhicules boutique.</li>
+                            <li><strong>5.03</strong> • Échange biens IG contre argent IRL interdit.</li>
+                        </ul>
+                    </div>
+
+                    <div id="legal" class="tab-pane">
+                        <h3>E.M.S & COMA</h3>
+                        <ul>
+                            <li><strong>1.01</strong> • Comas : Poings (souvenir de tout) / Arme de poing (flou sur l'agresseur) / Fusillade (amnésie court terme).</li>
+                            <li><strong>1.02</strong> • Un EMS ne doit pas intervenir en pleine fusillade.</li>
+                            <li><strong>1.03</strong> • Transport patient obligatoire pour balles de fusil/accidents graves.</li>
+                            <li><strong>1.04</strong> • Interdit de /me dans le coma.</li>
+                            <li><strong>1.05</strong> • Interdit de récupérer un joueur coma mort par balles.</li>
+                            <li><strong>1.06</strong> • L’EMS est impartial. Pas de réa sur demande. Les gagnants du gunfight doivent quitter la zone.</li>
+                        </ul>
+                        <h3>L.S.P.D / B.C.S.O</h3>
+                        <ul>
+                            <li><strong>2.01</strong> • Abus police envers joueurs (et vice-versa) interdits.</li>
+                            <li><strong>2.02</strong> • Interdit de se prendre pour un agent sans validation.</li>
+                            <li><strong>2.03</strong> • Ne jamais ouvrir le feu en premier (sommation ou danger de mort requis).</li>
+                            <li><strong>2.04</strong> • "Pit" autorisé avec accord hauts-gradés (4x4 avec pare-buffle préféré).</li>
+                            <li><strong>2.05</strong> • Vente/Possession d'armes de service interdite pour les civils.</li>
+                            <li><strong>2.06</strong> • Police ne s'immisce pas dans un RP préparé entre 2 groupes criminels (seulement quand ils se séparent).</li>
+                            <li><strong>2.07</strong> • Nombres d'agents adaptés (Supérette: 2 patrouilles, Banque: 12, Pacific: 15, Fédérale: 28).</li>
+                            <li><strong>2.08</strong> • Rancon : 300k$ à 500k$ par otage.</li>
+                            <li><strong>2.09 / 2.10</strong> • OP groupées LSPD/BCSO seulement en DEFCON 1 ou 2. 2 voitures max pour accompagner un Bobcat.</li>
+                        </ul>
+                        <h3>ENTREPRISE</h3>
+                        <ul>
+                            <li><strong>3.01</strong> • Interdit de retirer de l’argent de l’entreprise sans raison valable. Gestion rigoureuse des comptes.</li>
+                            <li><strong>3.02</strong> • Salaire maximum d’un patron : 9 Millions de dollars par semaine.</li>
+                            <li><strong>3.03</strong> • Une entreprise peut compter au maximum 2 patrons (1 patron et 1 co-patron).</li>
+                            <li><strong>3.04</strong> • Délaisser son entreprise est considéré comme une faillite.</li>
+                            <li><strong>3.05</strong> • Un patron ne peut pas posséder plus d’une entreprise.</li>
+                            <li><strong>3.06</strong> • Interdit d'offrir un service gratuitement en tant qu'employé ou patron.</li>
+                            <li><strong>3.07</strong> • Il est totalement interdit de configurer des macros pour effectuer son métier de farming.</li>
+                        </ul>
+                    </div>
+
+                    <div id="illegal" class="tab-pane">
+                        <h3>RÈGLEMENT ILLÉGAL</h3>
+                        <ul>
+                            <li><strong>4.01 - 4.06</strong> • Pas de braquage en Safe Zone (Hôpital, Comico, Mécano...). Pas de free loot (scène obligatoire). Max 50% retiré à un joueur coopératif. Valeur otage: 500k$ max.</li>
+                            <li><strong>4.07 - 4.08</strong> • Indépendants: pas d'armes lourdes. Gangs: 1 arme lourde pour 2 membres.</li>
+                            <li><strong>4.09 - 4.10</strong> • Règles braquages: Pacific (6 braqueurs/4 otages), Banque (4 braqueurs/3 otages), Bijouterie (3/2). Pas de braquage 30min avant un reboot.</li>
+                            <li><strong>4.11 - 4.12</strong> • Bobcat: 3 personnes min (5 si flic dans le convoi). Interdit de camper.</li>
+                            <li><strong>4.15</strong> • Fédérale à vie si: Mort de policiers sur 5 scènes ou 10 braquages cumulés.</li>
+                            <li><strong>4.17 - 4.18</strong> • Groupe officiel: 3 OP/semaine min. Effectifs max sur scène : Orga officielle 20, Non-off 4, Gang 25. Tenues/Véhicules obligatoires à partir de 5 membres.</li>
+                            <li><strong>4.19</strong> • Alliances entre groupes criminels interdites sans accord.</li>
+                            <li><strong>4.22</strong> • Trahison de son groupe = Mort RP possible.</li>
+                            <li><strong>4.28</strong> • Wipe en cas de changement de groupe criminel avec le même perso.</li>
+                            <li><strong>4.29</strong> • Gunfight : raison valable requise (pas pour un tir au pneu). 3 sommations espacées de 15s obligatoires.</li>
+                            <li><strong>4.36</strong> • 1 seul circuit de drogue par groupe (taxe 40% max).</li>
+                            <li><strong>4.37</strong> • Charbonneurs: petites armes uniquement, ne participent pas aux gunfights.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="boutique" class="page-section glass-panel">
+            <h2>BOUTIQUE DU SERVEUR</h2>
+            <p class="subtitle text-center" style="margin-bottom: 30px;">⚠️ Le paiement s'effectue uniquement par <strong>PayPal</strong> via l'ouverture d'un ticket sur notre serveur Discord.</p>
+            
+            <h3 class="shop-category-title">Catégorie : Armes</h3>
+            <div class="grid-container">
+                <div class="card shop-card">
+                    <div class="card-image"><img src="beretta.png" alt="Beretta"></div>
+                    <h3>Beretta</h3>
+                    <p class="price">9.99 €</p>
+                    <a href="https://discord.gg/vwSZKxMJYe" class="btn btn-primary" target="_blank">Acheter sur Discord</a>
+                </div>
+                <div class="card shop-card">
+                    <div class="card-image"><img src="canonscié.png" alt="Canon Scié"></div>
+                    <h3>Canon Scié</h3>
+                    <p class="price">24.99 €</p>
+                    <a href="https://discord.gg/vwSZKxMJYe" class="btn btn-primary" target="_blank">Acheter sur Discord</a>
+                </div>
+                <div class="card shop-card">
+                    <div class="card-image"><img src="smg.png" alt="SMG"></div>
+                    <h3>SMG</h3>
+                    <p class="price">34.99 €</p>
+                    <a href="https://discord.gg/vwSZKxMJYe" class="btn btn-primary" target="_blank">Acheter sur Discord</a>
+                </div>
+                <div class="card shop-card">
+                    <div class="card-image"><img src="fusilavancé.png" alt="Fusil Avancé"></div>
+                    <h3>Fusil Avancé</h3>
+                    <p class="price">49.99 €</p>
+                    <a href="https://discord.gg/vwSZKxMJYe" class="btn btn-primary" target="_blank">Acheter sur Discord</a>
+                </div>
+            </div>
+
+            <h3 class="shop-category-title" style="margin-top: 50px;">Catégorie : Véhicules</h3>
+            <div class="grid-container">
+                <div class="card shop-card">
+                    <div class="card-image"><img src="schlag.png" alt="Schlag"></div>
+                    <h3>Schlag</h3>
+                    <p class="price">20.00 €</p>
+                    <a href="https://discord.gg/vwSZKxMJYe" class="btn btn-primary" target="_blank">Acheter sur Discord</a>
+                </div>
+                <div class="card shop-card">
+                    <div class="card-image"><img src="reblax.png" alt="Reblax"></div>
+                    <h3>Reblax</h3>
+                    <p class="price">20.00 €</p>
+                    <a href="https://discord.gg/vwSZKxMJYe" class="btn btn-primary" target="_blank">Acheter sur Discord</a>
+                </div>
+                <div class="card shop-card">
+                    <div class="card-image"><img src="dubmono.png" alt="Dubmono"></div>
+                    <h3>Dubmono</h3>
+                    <p class="price">20.00 €</p>
+                    <a href="https://discord.gg/vwSZKxMJYe" class="btn btn-primary" target="_blank">Acheter sur Discord</a>
+                </div>
+                <div class="card shop-card">
+                    <div class="card-image"><img src="strman.png" alt="Strman"></div>
+                    <h3>Strman</h3>
+                    <p class="price">20.00 €</p>
+                    <a href="https://discord.gg/vwSZKxMJYe" class="btn btn-primary" target="_blank">Acheter sur Discord</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="recrutements" class="page-section glass-panel">
+            <h2>RECRUTEMENT STAFF</h2>
+            <p class="subtitle text-center" style="margin-bottom: 20px;">Remplissez ce formulaire pour postuler dans l'équipe de modération de Celestial RP. (Limite de 1 envoi par 24h)</p>
+            
+            <form id="webhook-form" class="custom-form">
+                <div class="form-group">
+                    <label for="discordName">Pseudo Discord :</label>
+                    <input type="text" id="discordName" name="discordName" required placeholder="Ex: Wasa#1234 ou @wasa">
+                </div>
+                <div class="form-group">
+                    <label for="age">Votre Âge :</label>
+                    <input type="number" id="age" name="age" required min="14" placeholder="Ex: 18">
+                </div>
+                <div class="form-group">
+                    <label for="experience">Expérience en modération :</label>
+                    <textarea id="experience" name="experience" rows="3" required placeholder="Avez-vous déjà été staff sur d'autres serveurs ? Détaillez."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="motivations">Vos motivations :</label>
+                    <textarea id="motivations" name="motivations" rows="5" required placeholder="Pourquoi souhaitez-vous rejoindre l'équipe Celestial ?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Envoyer la candidature</button>
+                <p id="form-status" style="display:none; margin-top:15px; text-align:center; font-weight:bold;"></p>
+            </form>
+        </section>
+
+        <section id="staff" class="page-section glass-panel">
+            <h2>ÉQUIPE STAFF</h2>
+            <div class="staff-grid">
+                <div class="card staff-card founder">
+                    <h3>wasa</h3>
+                    <p class="role">Fondateur</p>
+                </div>
+                <div class="card staff-card admin">
+                    <h3>ML</h3>
+                    <p class="role">Resp. Serveur</p>
+                </div>
+                <div class="card staff-card admin">
+                    <h3>Naylon</h3>
+                    <p class="role">Resp. Serveur</p>
+                </div>
+                <div class="card staff-card tech">
+                    <h3>kts</h3>
+                    <p class="role">Technical Team</p>
+                </div>
+                <div class="card staff-card mod">
+                    <h3>Synx</h3>
+                    <p class="role">Resp. Staff</p>
+                </div>
+                <div class="card staff-card mod">
+                    <h3>Froy</h3>
+                    <p class="role">Resp. Staff</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer-banner">
+        <img src="header.png" alt="Celestial RP Banner">
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
